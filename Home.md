@@ -1,3 +1,7 @@
 Welcome to the Bow wiki, in here will be guides on installing and using the language!
 
+- [Home](https://github.com/BowLang/Bow/wiki)
+- [Installing](https://github.com/BowLang/Bow/wiki/Installing-Bow)
+- Guide
+  - [Variables](https://github.com/BowLang/Bow/wiki/Declaring-and-Assigning-Variables)
 
